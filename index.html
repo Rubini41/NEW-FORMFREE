@@ -1,16 +1,34 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Search Box Form</title>
+    <title>Search Box Assignment</title>
 </head>
-<body style="text-align:center; font-family:Arial; margin-top:100px;">
 
-<h2>Search Box Form</h2>
+<body style="text-align:center; font-family:Arial; background:#f2f2f2;">
 
-<form action="https://formsubmit.co/sripri24082006@gmail.com" method="POST">
-    <input type="text" name="search" placeholder="Enter your search" required>
-    <button type="submit">Submit</button>
-</form>
+<div style="margin-top:120px;">
+
+    <h1 style="color:#333;">APEC Search Box</h1>
+
+    <input type="text" id="box" placeholder="Enter your search here"
+        style="padding:10px; width:250px; border-radius:5px; border:1px solid gray;">
+
+    <button onclick="show()"
+        style="padding:10px 20px; background:green; color:white; border:none; border-radius:5px;">
+        Search
+    </button>
+
+    <h2 id="result" style="margin-top:30px; color:blue;"></h2>
+
+</div>
+
+<script>
+function show() {
+    let text = document.getElementById("box").value;
+    document.getElementById("result").innerHTML =
+        "You searched: " + text;
+}
+</script>
 
 </body>
 </html>
